@@ -1,6 +1,6 @@
 # Schema
 
-## `videos`
+## `users`
 
 | **column name** | **data type** | **details**                    |
 |-----------------|---------------|--------------------------------|
@@ -9,3 +9,6 @@
 | `author_id`     | integer       | not null, indexed, foreign key |
 | `created_at`    | datetime      | not null                       |
 | `updated_at`    | datetime      | not null                       |
+
+- index on `author_id`
+- `author_id` references `users`
