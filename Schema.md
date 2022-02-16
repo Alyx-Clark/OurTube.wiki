@@ -31,3 +31,9 @@
 | `created_at`    | datetime      | not null                       |
 | `updated_at`    | datetime      | not null                       |
 
+- `author_id` references `users`
+- `post_id` references `post`
+- index on `author_id`
+- index on `post_id`
+- `belongs_to author`
+- `belongs_to post`
