@@ -2,7 +2,7 @@
 ## 1. Hosting on Heroku (0.5 days)
 
 ## 2. Splash/User Authentication (2 days)
-    - Sign up and login page
+    * Sign up and login page
 
 ## 3. Video upload and playback (2 days)
     * Creators will be able to upload videos
