@@ -50,3 +50,18 @@
 - `user_id` references `users`
 - index on `user_id`
 - `belongs_to user`
+
+## likes/dislikes
+
+| **column name** | **data type** | **details**                            |
+|-----------------|---------------|----------------------------------------|
+| `id`            | integer       | not null, primary key                  |
+| `user_id`       | integer       | not null, indexed, unique, foreign key |
+| `video_id`      | integer       | not null, indexed, unique, foreign key |
+| `updated_at`    | datetime      | not null                               |
+| `created_at`    | datetime      | not null                               |
+
+- `user_id` references `users`
+- `video_id` references `videos`
+- index on `user_id` and `video_id`
+- `belongs_to user`
