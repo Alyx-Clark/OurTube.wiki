@@ -34,3 +34,19 @@
 - index on `video_id`
 - `belongs_to author`
 - `belongs_to video`
+
+## videos
+
+| **column name** | **data type** | **details**                            |
+|-----------------|---------------|----------------------------------------|
+| `id`            | integer       | not null, primary key                  |
+| `title`         | string        | not null                               |
+| `description`   | string        | not null                               |
+| `length`        | integer       | not null                               |
+| `created_at`    | datetime      | not null                               |
+| `updated_at`    | datetime      | not null                               |
+| `user_id`       | integer       | not null, indexed, unique, foreign key |
+
+- `user_id` references `users`
+- index on `user_id`
+- `belongs_to user`
