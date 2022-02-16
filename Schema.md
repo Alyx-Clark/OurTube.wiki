@@ -19,16 +19,16 @@
 
 ## `comments`
 
-| **column name** | **data type** | **details**                    |
-|-----------------|---------------|--------------------------------|
-| `id`            | integer       | not null, primary key          |
-| `body`          | string        | not null                       |
-| `author_id`     | integer       | not null, indexed, foreign key |
-| `post_id`       | integer       | not null, indexed, foreign key |
-| `created_at`    | datetime      | not null                       |
-| `updated_at`    | datetime      | not null                       |
+| **column name** | **data type** | **details**                            |
+|-----------------|---------------|----------------------------------------|
+| `id`            | integer       | not null, primary key                  |
+| `body`          | string        | not null                               |
+| `user_id`       | integer       | not null, indexed, unique, foreign key |
+| `video_id`      | integer       | not null, indexed, unique, foreign key |
+| `created_at`    | datetime      | not null                               |
+| `updated_at`    | datetime      | not null                               |
 
-- `author_id` references `users`
+- `user_id` references `users`
 - `post_id` references `post`
 - index on `author_id`
 - index on `post_id`
