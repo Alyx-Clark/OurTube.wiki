@@ -10,14 +10,11 @@
 | `session_token`   | string        | not null, indexed, unique |
 | `created_at`      | datetime      | not null                  |
 | `updated_at`      | datetime      | not null                  |
-| `first_name`      | string        | not null                  |
-| `last_name`       | string        | not null                  |
-| `birthdate`       | datetime      | not null                  |
-| `phone_number`    | string        | not null                  |
+| `user_name`       | string        | not null                  |
 
 - index on `email, session_token, unique: true`
-- index on `first_name, last_name
-- `has_many uploads`
+- index on `username`
+- `has_many videos`
 - `has_many comments`
 
 ## `comments`
