@@ -1,4 +1,4 @@
-## 1. Hosting on Heroku (0.5 days)
+### 1. Hosting on Heroku (0.5 days)
 
 ## 2. Splash/User Authentication (2 days)
 
