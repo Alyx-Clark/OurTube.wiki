@@ -29,8 +29,8 @@
 | `updated_at`    | datetime      | not null                               |
 
 - `user_id` references `users`
-- `post_id` references `post`
-- index on `author_id`
-- index on `post_id`
+- `video_id` references `video`
+- index on `user_id`
+- index on `video_id`
 - `belongs_to author`
-- `belongs_to post`
+- `belongs_to video`
