@@ -6,7 +6,7 @@ Welcome to the OurTube wiki!
 * [Schema](https://github.com/Alyx-Clark/OurTube/wiki/Schema)
 * [Backend Routes](https://github.com/Alyx-Clark/OurTube/wiki/Backend-Routes)
 * [Sample State](https://github.com/Alyx-Clark/OurTube/wiki/Sample-State)
-* [Frontend Routes]() 
+* [Frontend Routes](https://github.com/Alyx-Clark/OurTube/wiki/Frontend-Routes) 
 
 
 
