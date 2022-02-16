@@ -1,6 +1,6 @@
 Welcome to the OurTube wiki!
 
-# OurTube design docs
+## OurTube design docs
 
 * MVP List
 * Schema
