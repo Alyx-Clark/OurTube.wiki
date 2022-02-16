@@ -4,9 +4,9 @@ Welcome to the OurTube wiki!
 
 * [MVP List](https://github.com/Alyx-Clark/OurTube/wiki/MVP-List)
 * [Schema](https://github.com/Alyx-Clark/OurTube/wiki/Schema)
-* [Backend Routes](
-* Sample State
-* Frontend Routes 
+* [Backend Routes](https://github.com/Alyx-Clark/OurTube/wiki/Backend-Routes)
+* [Sample State]()
+* [Frontend Routes]() 
 
 
 
