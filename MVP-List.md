@@ -14,3 +14,14 @@
 ## 5. Comments (2 days)
 * Users who are signed in will be able to comment on videos
 * Users will be able to see other users comments
+
+## 6. Search (2 days)
+* Users will have the option to search for specific videos by name
+* Clicking on a result will take the user to that video
+
+## 7. Production README (0.5 days)
+
+## Bonus
+* Number of plays
+* Upvotes/downvotes for comments
+* Channels and subscriptions
