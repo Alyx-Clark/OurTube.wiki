@@ -15,10 +15,13 @@
 
 ### `comments`
 * `GET /api/comments` - returns relevant comments (filtered by `data`/`params`)
-* `get /api/comments/:id - returns comment
+* `GET /api/comments/:id` - returns comment
 * `POST /api/comments` - create a comment
 * `PATCH /api/comments/:id` - edit a comment
 * `DELETE /api/comments/:id` - delete a comment
+
+### `videos`
+* `GET /api/videos/:id` - returns a video
 
 
 
