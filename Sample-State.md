@@ -8,15 +8,14 @@ Sample State
                 id: 1,
                 email: "email@email.com"
                 username: "flames123",
-                profileImage: "https://image.image.com/12345.png",
+                profileImage: "image.url",
             },
-            //...
         },
         videos: {
-            15: {
-                id: 15,
-                title: "Cat Fails",
-                description: "Watch my cat defy gravity!",
+            1: {
+                id: 1,
+                title: "Funny vid",
+                description: "Watch this funny vid",
                 uploaderId: 1,
                 movieURL: "https://www.videohost.com/12345.mp4",
                 thumbnail: "https://image.image.com/2345867.jpg",
