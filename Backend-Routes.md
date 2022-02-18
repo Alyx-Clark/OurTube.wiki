@@ -30,6 +30,10 @@
 ### `views`
 * `GET /api/videos/:video_id/views` - views for a specific video
 
+### `video_likes`
+* `POST /api/videos/:video_id/likes` - like a video
+* `DELETE /api/video_likes/:id` - delete a like on a video
+
 
 
 
