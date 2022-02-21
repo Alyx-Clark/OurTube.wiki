@@ -17,27 +17,37 @@ Sample State
                 title: "Funny vid",
                 description: "Watch this funny vid",
                 uploaderId: 1,
-                movieURL: "https://www.videohost.com/12345.mp4",
-                thumbnail: "https://image.image.com/2345867.jpg",
-                viewsCount: 23,
-                published: "4 hours ago",
-                likesCount: 14,
-                comments: {
-                             1: { // comment object },
-                             2: { // comment object },
-                             // ...
+                likes: 4,
+                views: 8,
+                uploadDate: 7 days ago,
+                videoSRC: "video.file",
+                thumbnailSRC: "pic.png",
                 },
             },
-            //...
-        }
-    },
+         comments: {
+            1: {
+                id: 1,
+                commenterId: 6,
+                videoId: 5,
+                body: 'this is a comment'
+                },
+            },
+         videoLikes: {
+            1: {
+                id: 9,
+                likerId: 5,
+                videoId: 3
+                },
+            },
     ui: {
         loading: true/false,
         modal: true/false
     },
     errors: {
         session: ["Password too short"],
-        uploadForm: ["Title cannot be blank"]
+        login: ['Incorrect username/password'],
+        comments: ['body cannot be blank'],
+        videoUpload: ['Title cannot be blank']
     },
-    session: { currentUserId: 1 }
+    session: { currentUserId: 3 }
 }
