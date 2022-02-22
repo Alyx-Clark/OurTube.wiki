@@ -6,10 +6,11 @@
 
 # Either:
 * `/`
-* `
+* `/results/search_query`
+* 
 
 # If logged in:
-* `/channel`
+* `/channel/userId`
    - `UserProfilePicture`
    - `Menu`
    - `Video`
