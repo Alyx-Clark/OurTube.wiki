@@ -6,8 +6,8 @@
 
 # Either:
 * `/`
-   - VideoIndex
-     - VideoIndexItem
+   - `VideoIndex`
+     - `VideoIndexItem`
 * `/results/search_query`
 * `/watch/videoId`
    - `VideoInfo`
