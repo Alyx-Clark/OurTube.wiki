@@ -9,7 +9,7 @@
    - VideoIndex
      - VideoIndexItem
 * `/results/search_query`
-* `/watch/videoId
+* `/watch/videoId`
    - `VideoInfo`
    - `Comments`
    - `RecommendedVideos`
