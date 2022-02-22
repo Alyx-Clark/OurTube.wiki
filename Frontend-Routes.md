@@ -9,6 +9,10 @@
    - VideoIndex
      - VideoIndexItem
 * `/results/search_query`
+* `/watch/videoId
+   - `VideoInfo`
+   - `Comments`
+   - `RecommendedVideos`
 
 # If logged in:
 * `/channel/userId`
