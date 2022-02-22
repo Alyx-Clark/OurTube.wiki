@@ -9,13 +9,15 @@
    - VideoIndex
      - VideoIndexItem
 * `/results/search_query`
-* 
 
 # If logged in:
 * `/channel/userId`
    - `UserProfilePicture`
    - `Menu`
    - `Video`
+* `/feed/subscriptions`
+   - `userIndex`
+
 
 # Modals:
 * signup
