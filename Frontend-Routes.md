@@ -6,6 +6,8 @@
 
 # Either:
 * `/`
+   - VideoIndex
+     - VideoIndexItem
 * `/results/search_query`
 * 
 
