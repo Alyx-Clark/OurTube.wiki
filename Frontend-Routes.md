@@ -1,7 +1,7 @@
-/
+`/`
 
-* /login
-   - SessionForm
-* /signup
-   - SessionForm
+* `/login`
+   - `SessionForm`
+* `/signup`
+   - `SessionForm`
 
