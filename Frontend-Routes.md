@@ -1,4 +1,4 @@
-`/`
+
 
 * `/login`
    - `SessionForm`
@@ -6,7 +6,7 @@
    - `SessionForm`
 
 # Either:
-* 
+* `/search`
 
 # If logged in:
 * `/`(exact)
