@@ -5,11 +5,12 @@
 * `/signup`
    - `SessionForm`
 
+# Either:
+* 
+
 # If logged in:
 * `/`(exact)
    - Redirects to `/home`
-* `/channel/:username
-* /
 
 # Modals:
 * signup
