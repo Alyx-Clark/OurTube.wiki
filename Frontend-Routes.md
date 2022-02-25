@@ -8,7 +8,7 @@
 * `/`
    - `VideoIndex`
      - `VideoIndexItem`
-* `/results/search_query`
+* `/results/searchQuery`
 * `/watch/videoId`
    - `VideoInfo`
    - `Comments`
