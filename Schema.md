@@ -35,7 +35,7 @@
 - `belongs_to author`
 - `belongs_to video`
 
-## videos
+## `videos`
 
 | **column name** | **data type** | **details**                            |
 |-----------------|---------------|----------------------------------------|
@@ -51,7 +51,7 @@
 - index on `user_id`
 - `belongs_to user`
 
-## likes/dislikes
+## `likes`
 
 | **column name** | **data type** | **details**                            |
 |-----------------|---------------|----------------------------------------|
