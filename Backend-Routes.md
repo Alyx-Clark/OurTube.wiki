@@ -8,7 +8,7 @@
 * `GET /api/users` - return all users
 * `GET /api/users/:id` - returns the specific user information
 * `POST /api/users` - user sign up
-* `PATCH /api/users` - edit user info
+* `PATCH /api/users/:id` - edit user info
 * `DELETE /api/users/:id` - delete user
 
 ### `session`
