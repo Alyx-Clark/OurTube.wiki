@@ -1,3 +1,11 @@
+## Organization for Frontend Components:
+- Root
+    - App
+        - `NavSidebar` 
+            - `NavLinks`
+            - `CurrentUserBlurb`
+        - [ Main Component ]
+        - `RightBar`
 
 * `/login`
    - `SessionForm`
