@@ -27,7 +27,7 @@
 * `POST /api/videos` - create a video
 * `DELETE /api/videos/:id` - delete a video
 
-### `video_likes`
+### `likes`
 * `POST /api/likes` - like a video
 * `DELETE /api/likes/:id` - delete a like on a video
 
