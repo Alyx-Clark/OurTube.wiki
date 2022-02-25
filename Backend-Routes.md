@@ -17,7 +17,7 @@
 
 ### `comments`
 * `GET /api/comments/:id` - returns a specific comment
-* `POST /api/videos/:video_id/comments` - create a comment
+* `POST /api/comments` - create a comment
 * `PATCH /api/comments/:id` - edit a comment
 * `DELETE /api/comments/:id` - delete a comment
 
@@ -27,12 +27,9 @@
 * `POST /api/videos` - create a video
 * `DELETE /api/videos/:id` - delete a video
 
-### `views`
-* `GET /api/videos/:video_id/views` - views for a specific video
-
 ### `video_likes`
-* `POST /api/videos/:video_id/likes` - like a video
-* `DELETE /api/video_likes/:id` - delete a like on a video
+* `POST /api/likes` - like a video
+* `DELETE /api/likes/:id` - delete a like on a video
 
 
 
